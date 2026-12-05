@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Default" />
+  </Configurations>
+  <Project Path="Bemiwy POS installer/Bemiwy POS installer.vdproj" Type="Installer">
+    <BuildType Project="Release" />
+    <Build />
+  </Project>
+</Solution>
